@@ -5,6 +5,7 @@ A project repository for thermostat.
 ## Project Structure
 
 - `LICENSE`
+- `README.md`
 - `furry/`
 - `fury/`
 - `thermostat.py`
